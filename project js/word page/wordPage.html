@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="wordPage.css">
+</head>
+<body>
+       <header>
+        <div id="header">
+
+            <div class="menu">
+                <h3 id="titleApp">VocabApp</h3>
+                <a href="">Dashboard</a>
+                <a href="./categories.html">Categories</a>
+                <a href="">Vocabulary</a>
+                <a href="">Flashcards</a>
+                <a href="./quiz.html">Quiz</a>
+            </div>
+
+            <div>
+                <button id="btn_logout">Logout</button>
+            </div>
+        </div>
+    </header>
+
+
+    <div class="background">
+        <div class="headBody">
+            <h1>Vocabulary Words</h1>
+            <div class="buttonAdd">
+                <button class="button" id="btn-update">Add New Word</button>
+            </div>
+        </div>
+        
+        <div>
+            <select id="SearchOfCategory">
+                    <option value="">All Categories</option>
+                    <option value="con vật">Con vật</option>
+                    <option value="cây cối">Cây cối</option>
+            </select>
+            <br>
+            <input type="text" id="Search" placeholder="Search vocabulary...">
+            <div class="list">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>WORD</th>
+                            <th>MEANING</th>
+                            <th>CATEGORY</th>
+                            <th>ACTION</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tbody">
+
+                    </tbody>
+                </table>
+
+            </div>
+        </div>
+    </div>
+
+
+<!--Update-->
+<div class="update" id="update">
+    <div class="update-box">
+        <div class="update-header">
+            <span>Add New Word</span>
+            <button id="btnout" class="buttonX">X</button>
+        </div>
+
+        <div class="update-body">
+            <p>Word</p>
+            <input type="text" id="word">
+
+            <p>Meaning</p>
+            <textarea id="meaning"></textarea>
+
+            <p>Category</p>
+            <input type="text" id="category">
+        </div>
+
+        <div class="update-footer">
+            <button id="btnCancel">Cancel</button>
+            <button id="btnUpdate">Save</button>
+        </div>
+    </div>
+</div>
+
+<!--Edit word-->
+<div class="editWord" id="editWord">
+    <div class="edit-box" id="edit-box">
+        <div class="edit-header" id="edit-header">
+            <span>Edit word</span>
+            <button id="btnX" class="buttonX">X</button>
+        </div>
+        <div class="edit-body" id="edit-body">
+            <p>Word</p>
+            <input type="text" id="edit-word">
+
+            <p>Meaning</p>
+            <textarea id="edit-meaning"></textarea>
+
+            <p>Category</p>
+            <input type="text" id="edit-category">
+        </div>
+        <div class="edit-footer" id="edit-footer">
+            <button id="btnCancell" class="btnCancell">Cancel</button>
+            <button id="btnEdit" class="btnEdit">Save</button>
+        </div>
+    </div>
+</div>
+
+<!--Delete-->
+<div class="delete-Word" id="delete-Word">
+    <div class="delete-box">
+        <div class="delete-header">
+            <span>Delete Word</span>
+            <button id="buttonX" class="buttonX">X</button>
+        </div>
+        <div class="delete-body">
+            <span>bạn muốn xoá từ này?</span>
+        </div>
+        <div class="delete-footer">
+            <button id="buttonCancell">Cancel</button>
+            <button id="buttonDelete">Delete</button>
+        </div>
+    </div>
+</div>
+
+
+
+        
+    <script src="wordPage.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+.head{
+    display: flex;        /*gắn 1 dòng */
+    justify-content: space-between; /*đẩy ra giữa */
+    padding: 0px 8% 0px 8%  ; 
+    border-bottom: 1px solid #eee; /*dg kẻ mờ*/
+    box-shadow: 0px 16px 48px 0px #0000002D;
+
+}
+.button{
+    display: flex;
+    gap : 10px;
+    padding: 25px;
+}
+.login{
+    background-color: rgb(59, 130, 246);
+    color: #eee;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+.Register{
+    background-color: rgb(34, 197, 94);
+    color: #eee;
+    border-radius: 5px;
+    padding: 10px 20px;
+}
+.background{
+    background-color: rgb(243, 244, 246);
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+}
+.body{
+    background-color: rgb(255, 255, 255);
+    padding: 1px 40px;
+    width: 448px;
+    height: 634px;
+    margin: 80px;
+    display: flex;
+    flex-direction: column;
+
+    
+}
+a{
+    text-decoration: none;  
+}
+h1{
+    text-align: center;
+}
+input{
+    height: 40px;
+    border-radius: 10px;
+    /* border: rgb(222, 226, 230); */
+}
+.register{
+    background-color: #22C55E;
+    color: #FFFFFF;
+    border-radius: 10px;
+    height: 7%;
+
+}
+.error {
+    color: red;
+    font-size: 13px;
+    margin: 5px 0 10px;
+}

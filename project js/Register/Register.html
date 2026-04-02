@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ĐĂNG NHẬP</title>
+    <link rel="stylesheet" href="Register.css">
+</head>
+<body>
+    <header class="head">
+        <h1>VocabApp</h1>
+        <div class="button">
+            <a href="../login/login.html" class="login">Login</a>
+            <a href="../Register/Register.html" class="Register">Register</a>
+        </div>
+    </header>
+    <div class="background">
+        <div class="body">
+            <h1>Register</h1>
+            <p>First Name</p>
+            <input type="text" id="FirstName">
+            <p class="error" id="FirstNameError"></p>
+
+            <p>Last Name</p>
+            <input type="text" id="LastName">
+            <p class="error" id="LastNameError"></p>
+
+            <p>Email</p>
+            <input type="text" id="Email" type="email">  
+            <!-- typr=email -->
+            <p class="error" id="EmailError" ></p>
+
+            <p>Password</p>
+            <input  id="Password" type="password">
+            <!-- type= password -->
+            <p class="error" id="PasswordError"></p>
+
+            <p>Confirm Password</p>
+            <input  id="ConfirmPassword" type="password">
+            <p class="error" id="ConfirmPasswordError"></p>
+
+            <br>
+            <button id="register" type="button" class="register">Register</button>
+        </div>
+    </div>
+    <script src="Register.js"></script>
+</body>
+</html>
